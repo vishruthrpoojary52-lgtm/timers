@@ -1,0 +1,26 @@
+body{
+    margin: 10px;;
+    background-color: rgb(157, 68, 176);
+    align-items: center;
+    display: block;
+    text-align: center;
+    justify-items: center;
+}
+#countlabel{
+    margin: 10px;
+    background-color: rgb(171, 212, 212);
+    font-style: italic;
+    font-size: 100px;
+}
+.container{
+    display: flex;
+    margin: 10px 20px;
+    font-size: larger;
+}
+.btn{
+    margin: 10px 20px;
+    background-color: rgb(221, 186, 140);
+    padding: 10px 20px;
+    align-items: center;
+    font-style: 10px 20px;
+}
